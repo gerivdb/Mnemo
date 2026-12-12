@@ -1,3 +1,11 @@
+---
+intent_hash: 0x95df78354bc8bc2e
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Open Issues Summary - January 7, 2026
 
 This document provides an index of all open GitHub issues analyzed on 2026-01-07.
