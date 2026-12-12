@@ -1,3 +1,11 @@
+---
+intent_hash: 0xd40a1e8dd4e16b7f
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Technical Report: Issue #587 - Observations Not Being Stored
 
 **Issue:** v9.0.0: Observations not being stored - SDK agent stuck on 'Awaiting tool execution data'

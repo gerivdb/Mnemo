@@ -1,3 +1,11 @@
+---
+intent_hash: 0xf01b8c0f1e4c9e97
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #590: Blank Terminal Window Pops Up on Windows When Chroma MCP Server Starts
 
 **Date:** 2026-01-07
