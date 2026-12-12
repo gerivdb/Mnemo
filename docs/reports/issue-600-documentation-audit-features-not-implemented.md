@@ -1,3 +1,11 @@
+---
+intent_hash: 0xb8b43ba749d290b5
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #600: Documentation Audit - Features Documented But Not Implemented
 
 **Report Date:** 2026-01-07

@@ -1,3 +1,11 @@
+---
+intent_hash: 0xc304b4e112c40702
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Technical Report: Issue #599 - Windows Drive Root 400 Error
 
 **Issue:** [#599](https://github.com/thedotmack/claude-mem/issues/599)
