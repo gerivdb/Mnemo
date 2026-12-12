@@ -1,3 +1,11 @@
+---
+intent_hash: 0x9d99e91c332ae07d
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #543 Analysis: /claude-mem Slash Command Not Available Despite Installation
 
 **Date:** 2026-01-05
