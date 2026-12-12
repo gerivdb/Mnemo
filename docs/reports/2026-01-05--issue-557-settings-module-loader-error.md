@@ -1,3 +1,11 @@
+---
+intent_hash: 0x7f17bd799830562c
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Investigation Report: Issue #557 - Plugin Fails to Start
 
 **Date:** January 5, 2026
