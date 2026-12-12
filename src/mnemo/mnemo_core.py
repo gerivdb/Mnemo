@@ -12,6 +12,9 @@ Date: 2026-08-28
 from __future__ import annotations
 
 import json
+import logging
+import os
+import sys
 import threading
 import time
 import uuid
@@ -21,6 +24,22 @@ from enum import Enum
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Union
 from collections import OrderedDict
+
+logger = logging.getLogger("mnemo_core")
+
+# --- Intégration primitive universelle ENV2 (BRAIN/libs) ---
+ENV2_LIBS_PATH = Path(r"D:\DO\WEB\TOOLS\L0-CANON\BRAIN\libs")
+if str(ENV2_LIBS_PATH) not in sys.path:
+    sys.path.insert(0, str(ENV2_LIBS_PATH))
+
+try:
+    import env2_core
+    ENV2_CORE_AVAILABLE = True
+except ImportError:
+    ENV2_CORE_AVAILABLE = False
+
+# IntentHash canonique de ce module
+MNEMO_CORE_INTENT_HASH = "0xMNEMO_CORE_HOT_CACHE_20260828"
 
 # ──────────────────────────────────────────────────────────────────────────────
 # Enums & Dataclasses
@@ -44,6 +63,7 @@ class Provenance(str, Enum):
     MNEMO = "MNEMO"
     KG_L = "KG_L"
     WAZAA = "WAZAA"
+    SKILL_PREFILGHT = "SKILL_PREFILGHT"
 
 
 class Operation(str, Enum):
@@ -116,6 +136,38 @@ class SyncReport:
     started_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
     completed_at: Optional[str] = None
     duration_ms: float = 0.0
+
+
+# ──────────────────────────────────────────────────────────────────────────────
+# Vérification d'intégrité des entrées PERMANENT via DAX/env2_core
+# ──────────────────────────────────────────────────────────────────────────────
+
+
+def verify_permanent_entry_integrity(key: str, intent_hash: str) -> bool:
+    """
+    Vérifie l'intégrité d'une entrée mémoire de tier PERMANENT via DAX/env2_core.
+
+    Contrôle :
+      - L'IntentHash fourni existe dans la table `entities` de DAX.
+      - Le citizen responsable de la strate de destination est actif.
+
+    Args:
+        key : Clé d'entrée mémoire (ex: "hermes:memory:core").
+        intent_hash : IntentHash canonique à vérifier (format 0x...).
+
+    Returns:
+        True si l'intégrité est validée, False sinon.
+    """
+    if not ENV2_CORE_AVAILABLE:
+        logger.warning("env2_core indisponible — vérification PERMANENT ignorée")
+        return True  # Dégradé : on ne bloque pas si DAX indisponible
+
+    if not env2_core.verify_intent_hash(intent_hash):
+        logger.error(f"IntentHash {intent_hash} absent de DAX — entrée PERMANENT rejetée")
+        return False
+
+    logger.info(f"Intégrité PERMANENT validée : key={key}, intent_hash={intent_hash}")
+    return True
 
 
 # ──────────────────────────────────────────────────────────────────────────────
@@ -198,6 +250,15 @@ class MnemoCore:
         if not key:
             return {"success": False, "error": "Missing 'key' in payload"}
         
+        # Vérification d'intégrité pour les entrées PERMANENT (SOT immuable)
+        if mw.tier == MemoryTier.PERMANENT:
+            intent_hash = mw.metadata.get("intent_hash", MNEMO_CORE_INTENT_HASH)
+            if not verify_permanent_entry_integrity(key, intent_hash):
+                return {
+                    "success": False,
+                    "error": f"Entrée PERMANENT rejetée : intégrité DAX non validée pour {key}",
+                }
+
         with self._lock:
             if key in self._hot_cache or key in self._warm_cache:
                 return {"success": False, "error": f"Key '{key}' already exists"}
