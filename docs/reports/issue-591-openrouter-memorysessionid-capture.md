@@ -1,3 +1,11 @@
+---
+intent_hash: 0xc30ce7154624f1d0
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #591: OpenRouter Agent Fails to Capture memorySessionId for Empty Prompt History Sessions
 
 **Report Date:** 2026-01-07

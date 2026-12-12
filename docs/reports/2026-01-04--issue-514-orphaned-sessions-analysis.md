@@ -1,3 +1,11 @@
+---
+intent_hash: 0x1ba42208e03059c1
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #514: Orphaned Observer Session Files Analysis
 
 **Date:** January 4, 2026

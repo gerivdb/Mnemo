@@ -1,3 +1,11 @@
+---
+intent_hash: 0x5531eb7b7f91536e
+created: 2026-11-18T01:18:29Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 🌐 Aceasta este o traducere automată. Corecțiile din partea comunității sunt binevenite!
 
 ---

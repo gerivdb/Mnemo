@@ -1,3 +1,11 @@
+---
+intent_hash: 0x04d3854106f3500c
+created: 2026-11-18T01:18:29Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 🌐 Ez egy automatikus fordítás. Közösségi javítások szívesen fogadottak!
 
 ---

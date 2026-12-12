@@ -1,3 +1,11 @@
+---
+intent_hash: 0x063ff5d6fe4a5707
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #598: Conversation History Pollution - Technical Analysis Report
 
 **Issue:** Too many messages, polluting my conversation history

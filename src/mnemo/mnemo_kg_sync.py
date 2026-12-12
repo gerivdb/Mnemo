@@ -25,7 +25,7 @@ from typing import Any, Dict, List, Optional, Set
 sys.path.insert(0, r"D:\DO\WEB\TOOLS\L0-CANON\ENV3-repo\scripts")
 from n243_gate_bridge import validate as n243_validate  # noqa: E402
 
-from src.mnemo.mnemo_core import MnemoCore, MemoryEntry, MemoryTier, Provenance
+from mnemo_core import MnemoCore, MemoryEntry, MemoryTier, Provenance
 
 
 # ──────────────────────────────────────────────────────────────────────────────
@@ -33,7 +33,7 @@ from src.mnemo.mnemo_core import MnemoCore, MemoryEntry, MemoryTier, Provenance
 # ──────────────────────────────────────────────────────────────────────────────
 
 KG_L_GRAPH_PATH = Path(r"D:\DO\WEB\TOOLS\L4-TOOLS\KG-L\docs\ecosystem_kg_full.json")
-KG_L_EDGE_TYPES = {"causes", "confounds", "prevents", "correlates"}
+KG_L_EDGE_TYPES = {"causes", "confounds", "prevents", "correlates", "memory_promotes_to"}
 
 
 @dataclass

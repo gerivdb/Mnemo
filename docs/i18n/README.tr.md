@@ -1,3 +1,11 @@
+---
+intent_hash: 0xb9701e830e3275c2
+created: 2026-11-18T01:18:29Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 🌐 Bu otomatik bir çevirisidir. Topluluk düzeltmeleri memnuniyetle karşılanır!
 
 <h1 align="center">

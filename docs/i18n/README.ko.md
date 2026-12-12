@@ -1,3 +1,11 @@
+---
+intent_hash: 0x8c3c292651b56939
+created: 2026-11-18T01:18:29Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 🌐 이것은 자동 번역입니다. 커뮤니티의 수정 제안을 환영합니다!
 
 ---

@@ -1,3 +1,11 @@
+---
+intent_hash: 0x6756a882eac31497
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Technical Report: Worker Daemon Child Process Leak
 
 **Issue:** #603 - Bug: worker-service daemon leaks child claude processes

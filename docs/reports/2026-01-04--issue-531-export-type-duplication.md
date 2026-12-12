@@ -1,3 +1,11 @@
+---
+intent_hash: 0x1bd9a668518b1dae
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #531: Export Script Type Duplication
 
 ## Summary

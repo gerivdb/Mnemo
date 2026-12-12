@@ -1,3 +1,11 @@
+---
+intent_hash: 0xb95cf9b25a8fd27f
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Investigation Report: Stuck Observations in Processing State
 
 **Date:** January 2, 2026

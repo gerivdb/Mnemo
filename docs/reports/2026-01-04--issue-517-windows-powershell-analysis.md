@@ -1,3 +1,11 @@
+---
+intent_hash: 0xf94dc99d29b40b56
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #517 Analysis: Windows PowerShell Escaping in cleanupOrphanedProcesses()
 
 **Date:** 2026-01-04

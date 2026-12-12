@@ -1,3 +1,11 @@
+---
+intent_hash: 0x5094b9238a4cae91
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #597: Too Many Bugs - Technical Analysis Report
 
 **Date:** 2026-01-07

@@ -1,3 +1,11 @@
+---
+intent_hash: 0x9edede72de2e8936
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #555 Analysis: Windows Hooks Not Executing - hasIpc Always False
 
 **Date:** 2026-01-05

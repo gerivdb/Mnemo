@@ -1,3 +1,11 @@
+---
+intent_hash: 0x9297d256cc10d8ef
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Generator Failure Investigation Report
 
 **Date:** January 2, 2026

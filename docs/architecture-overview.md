@@ -1,3 +1,11 @@
+---
+intent_hash: 0xe9a7a0056e5b5b6a
+created: 2026-11-18T01:18:29Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # claude-mem Architecture Overview
 
 ## System Layers

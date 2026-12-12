@@ -1,3 +1,11 @@
+---
+intent_hash: 0x15670b785e9dbed9
+created: 2026-11-18T01:18:29Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 <claude-mem-context>
 # Recent Activity
 

@@ -1,3 +1,11 @@
+---
+intent_hash: 0xf64ef858e98a2c75
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Session ID Usage Validation Test Failures Analysis
 
 **Report Date:** 2026-01-04

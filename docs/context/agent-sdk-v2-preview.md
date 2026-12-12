@@ -1,3 +1,11 @@
+---
+intent_hash: 0x24cfc5085461209e
+created: 2026-11-18T01:18:29Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # TypeScript SDK V2 interface (preview)
 
 Preview of the simplified V2 TypeScript Agent SDK, with session-based send/receive patterns for multi-turn conversations.

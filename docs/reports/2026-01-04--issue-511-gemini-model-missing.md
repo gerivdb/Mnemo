@@ -1,3 +1,11 @@
+---
+intent_hash: 0x34062bf03b52af7c
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #511: GeminiAgent Missing gemini-3-flash Model
 
 ## Summary

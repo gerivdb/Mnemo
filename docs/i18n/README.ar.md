@@ -1,3 +1,11 @@
+---
+intent_hash: 0xc7d826e3572db5d3
+created: 2026-11-18T01:18:29Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 <section dir="rtl">
 <h1 align="center">
   <br>

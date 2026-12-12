@@ -1,3 +1,11 @@
+---
+intent_hash: 0x28ed02c3f6db20fa
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Intentional Patterns Validation Report
 
 **Generated:** 2026-01-13

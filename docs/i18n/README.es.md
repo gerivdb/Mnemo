@@ -1,3 +1,11 @@
+---
+intent_hash: 0x740bd6821f6245a0
+created: 2026-11-18T01:18:29Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 🌐 Esta es una traducción automática. ¡Las correcciones de la comunidad son bienvenidas!
 
 ---

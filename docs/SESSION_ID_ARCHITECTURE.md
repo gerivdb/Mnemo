@@ -1,3 +1,11 @@
+---
+intent_hash: 0x6eb7747c23208a0d
+created: 2026-11-18T01:18:29Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Session ID Architecture
 
 ## Overview

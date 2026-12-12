@@ -1,3 +1,11 @@
+---
+intent_hash: 0x91582ba535149f2b
+created: 2026-11-18T01:18:29Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Error Handling Anti-Pattern Cleanup Plan
 
 **Total: 132 anti-patterns to fix**

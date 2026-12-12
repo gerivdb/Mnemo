@@ -1,3 +1,11 @@
+---
+intent_hash: 0x085e10b6d4d7488e
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #588: Unexpected API Charges from ANTHROPIC_API_KEY Discovery
 
 **Date:** January 7, 2026

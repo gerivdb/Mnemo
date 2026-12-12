@@ -1,3 +1,11 @@
+---
+intent_hash: 0x0dce08360c73f7db
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Investigation Report: Issue #544 - mem-search Skill Hint Shown to Claude Code Users
 
 **Date:** 2026-01-05

@@ -1,3 +1,11 @@
+---
+intent_hash: 0x1c96b6d79f40dd1f
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Anti-Pattern Czar Generalization Analysis
 
 *Generated: January 10, 2026*

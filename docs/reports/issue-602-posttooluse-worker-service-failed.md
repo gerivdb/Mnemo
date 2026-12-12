@@ -1,3 +1,11 @@
+---
+intent_hash: 0xa5353cccf4183e07
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #602: PostToolUse Error - Worker Service Failed to Start (Windows)
 
 **Report Date:** 2026-01-07

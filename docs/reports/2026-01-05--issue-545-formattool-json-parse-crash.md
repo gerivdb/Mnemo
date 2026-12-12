@@ -1,3 +1,11 @@
+---
+intent_hash: 0xa19ce5f1b9179316
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #545: formatTool Crashes on Non-JSON Tool Input Strings
 
 ## Summary

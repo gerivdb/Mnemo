@@ -1,3 +1,11 @@
+---
+intent_hash: 0xb07538030d54defc
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # All Open Issues Explained
 
 *Generated: January 7, 2026*

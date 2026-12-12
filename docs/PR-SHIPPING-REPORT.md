@@ -1,3 +1,11 @@
+---
+intent_hash: 0xca98355316cb1de1
+created: 2026-11-18T01:18:29Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Claude-Mem PR Shipping Report
 *Generated: 2026-02-04*
 
