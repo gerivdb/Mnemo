@@ -1,3 +1,11 @@
+---
+intent_hash: 0xbffe7193ce23b061
+created: 2026-11-18T01:18:29Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Version Consistency Fix (Issue #XXX)
 
 ## Problem
