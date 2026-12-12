@@ -1,3 +1,11 @@
+---
+intent_hash: 0xeb26b0ba30d34c56
+created: 2026-11-18T01:18:29Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # claude-mem Production Guide
 
 Practical guide based on 23 days of production usage with 3,400+ observations across two physical servers and 8 projects.

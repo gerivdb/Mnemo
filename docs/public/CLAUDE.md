@@ -1,3 +1,11 @@
+---
+intent_hash: 0xfed6e3942b65f0e7
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Claude-Mem Public Documentation
 
 ## What This Folder Is
