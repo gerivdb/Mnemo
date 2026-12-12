@@ -1,3 +1,11 @@
+---
+intent_hash: 0xda01cbe8629d4a5f
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Session ID Refactor Test Failures Analysis
 
 **Date:** 2026-01-04
