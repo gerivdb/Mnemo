@@ -96,3 +96,6 @@ Verified on Windows 11 with username containing spaces:
 - Maintains backward compatibility with `CLAUDE_CODE_PATH` setting
 - No impact on non-Windows platforms
 - Related to Issue #733 (credential isolation) - separate fix
+
+
+*Source : gerivdb/gerivdb/Mnemo*
