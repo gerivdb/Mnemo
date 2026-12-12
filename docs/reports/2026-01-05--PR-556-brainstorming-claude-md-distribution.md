@@ -1,3 +1,11 @@
+---
+intent_hash: 0xd766fea12752d49c
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 Brainstorming Report: CLAUDE.md Distribution Architecture
 
   Problem Statement
