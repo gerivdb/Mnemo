@@ -1,3 +1,11 @@
+---
+intent_hash: 0x970ef0b66482d2a0
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #527: uv Detection Fails on Apple Silicon Macs with Homebrew Installation
 
 **Date**: 2026-01-04

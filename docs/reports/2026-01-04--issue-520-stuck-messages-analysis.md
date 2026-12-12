@@ -1,3 +1,11 @@
+---
+intent_hash: 0xb548ee34f768d97b
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #520: Stuck Messages Analysis
 
 **Date:** January 4, 2026
