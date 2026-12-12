@@ -1,3 +1,11 @@
+---
+intent_hash: 0x627bb4ebf2dbfefb
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Unjustified Logic Report - worker-service.ts
 
 **Generated:** 2026-01-13
