@@ -1,3 +1,11 @@
+---
+intent_hash: 0x9890f69cd07f527b
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #596: ProcessTransport is not ready for writing - Generator aborted on every observation
 
 **Date:** 2026-01-07
