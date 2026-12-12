@@ -1,3 +1,11 @@
+---
+intent_hash: 0xa17c648da3d15c73
+created: 2026-11-18T01:18:30Z
+profil: TOOL
+role: outil_ecosysteme
+source_repo: gerivdb/Mnemo
+status: active
+---
 # Issue #532: Memory Leak in SessionManager - Analysis Report
 
 **Date**: 2026-01-04
